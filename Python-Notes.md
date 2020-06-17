@@ -1,5 +1,4 @@
-# Jet Brains
-Storing jet brains project notes
+# Python Notes
 
 Function
 
