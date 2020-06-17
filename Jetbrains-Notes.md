@@ -1,5 +1,3 @@
-Welcome to the Jetbrainsproject wiki!
-
 # Jetbrainsproject
 Storing jet brains project notes
 
