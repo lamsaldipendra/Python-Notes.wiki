@@ -1,4 +1,4 @@
-# Jetbrainsproject
+# Jet Brains
 Storing jet brains project notes
 
 Function
