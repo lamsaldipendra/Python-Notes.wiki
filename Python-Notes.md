@@ -241,5 +241,98 @@ World!
 ```
 len() of string with escaping character included in it includes in its counting.
 
+## Comparison operators
+Comparison or relation operations let you compare two values and determine the relation between them. There are ten comparison operators in Python:
+
+* `<` strictly less than
+* `<=` less than or equal
+* `>` strictly greater than
+* `>=` greater than or equal
+* `==` equal
+* `!=` not equal
+* `is` object identity
+* `is not` negated object identity
+* `in` membership
+* `not in` negated membership.
+
+The `result` of applying these operators is `always bool`. The following sections focus on the first six operators, but you can find more details about identity and membership testing in the next topics.
+```
+a = 5
+b = -10
+c = 15
+ 
+result_1 = a < b   # False
+result_2 = a == a  # True
+result_3 = a != b  # True
+result_4 = b >= c  # False
+```
+Any expression that returns integer is a valid comparison operand too:
+```
+calculated_result = a == b + c  # True
+```
+Comparison chaining - joining logical operators.
+```
+#joining example 
+x = -5
+y = 10
+z = 12 
+result = x < y and y <= z  # True
+
+#chaining example
+x < y <= z # same as above but y is evaluated only once
+```
+
+## String Formatting
+### The str. format() method
+The operation of the method is already described in its name: in the string part, we introduce curly braces as placeholders for variables enlisted in the format part:
+```
+print('Mix {}, {} and a {} to make an ideal omelet.'.format('2 eggs', '30 g of milk', 'pinch of salt'))
+```
+Output:
+```
+Mix 2 eggs, 30 g of milk and a pinch of salt to make an ideal omelet.
+```
+Changing positions:
+```
+print('{0} in the {1} by Frank Sinatra'.format('Strangers', 'Night'))
+print('{1} in the {0} by Frank Sinatra'.format('Strangers', 'Night'))
+
+outputs:
+Strangers in the Night by Frank Sinatra
+Night in the Strangers by Frank Sinatra
+```
+can also use keywords to make such string more readable
+```
+print('The {film} at {theatre} was {adjective}!'.format(film='Lord of the Rings',
+                                                        adjective='incredible',
+                                                        theatre='BFI IMAX'))
+Output:
+The Lord of the Rings at BFI IMAX was incredible!
+```
+Also, you can combine both positional and keyword arguments:
+```
+print('The {0} was {adjective}!'.format('Lord of the Rings', adjective='incredible'))
+# The Lord of the Rings was incredible!
+```
+Keep tabs on the order of your arguments, though:
+```
+print('The {0} was {adjective}!'.format(adjective='incredible', 'Lord of the Rings'))
+# SyntaxError: positional argument follows keyword argument
+```
+### Formatted string literals
+Formatted string literals (or, simply, f-strings) are used to embed the values of expressions inside string literals
+```
+name = 'Elizabeth II'
+title = 'Queen of the United Kingdom and the other Commonwealth realms'
+reign = 'the longest-lived and longest-reigning British monarch'
+f'{name}, the {title}, is {reign}.'
+```
+
+
+
+
+
+
+
 
 
