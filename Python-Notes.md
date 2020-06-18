@@ -137,5 +137,10 @@ Truthy and Falsy Values
     # `and` has a higher priority than `or`
     truthy_integer = False or 5 and 100  # 100
 
-    The operators or and and return one of their operands, not necessarily of the boolean type. Nonetheless, not always returns a boolean value.
+    The operators or and and return one of their operands, not necessarily of the boolean type. But, not always returns a boolean value.
     Example: tricky = not (False or '')  # True
+
+Short-circuit evaluation
+The second operand in such an expression is evaluated only if the first one is not sufficient to evaluate the whole expression.
+x and y returns x if x is falsy; otherwise, it evaluates and returns y.
+x or y returns x if x is truthy; otherwise, it evaluates and returns y.
