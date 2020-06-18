@@ -187,7 +187,7 @@ print('deleted\b sign')  # delete sign
 * \v – vertical tabulation
 * \n – newline.
 ```
-print('Hello \nWorld!')
+print('Hello \nWorld!') #new line
 Hello
 World!
 ```
