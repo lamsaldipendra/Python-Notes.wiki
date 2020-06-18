@@ -89,29 +89,32 @@ surround a binary operator with a single space on both sides
 number=30+12      # No!
 number = 30 + 12  # It's better this way
 ```  
-### Knuth's style
+## Knuth's style
 
-    formulas always break before binary operations
-    # Yes: easy to match operators with operands
-    income = (gross_wages
+formulas always break before binary operations
+`Yes: easy to match operators with operands`
+```
+income = (gross_wages
               + taxable_interest
               + (dividends - qualified_dividends)
               - ira_deduction
               - student_loan_interest)
 
+```
 ## Boolean logic
 
-    True False value
-    3 boolean operators
-    2 binay operators; and & or, 1 unary operator; not
+* True False value
+* 3 boolean operators
+* 2 binay operators; and & or, 1 unary operator; not
 
-    And operator:
-    a = True and True    # True
-    b = True and False   # False
-    c = False and False  # False
-    d = False and True   # False
-
-    OR operator:
+And operator:
+```
+* a = True and True    # True
+* b = True and False   # False
+* c = False and False  # False
+* d = False and True   # False
+```
+OR operator:
     a = True or True    # True
     b = True or False   # True
     c = False or False  # False
