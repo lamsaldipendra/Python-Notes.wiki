@@ -133,7 +133,7 @@ Here are the operators in order of their priorities: not, and, or. So, not is co
 print(False or not False)  # True
 ```
 
-# Truthy and Falsy Values
+### Truthy and Falsy Values
 
 When used with logical operators, values of non-boolean types, such as integers or strings, are called truthy or falsy
 It depends on whether they are interpreted as True or False.
@@ -168,7 +168,7 @@ The second operand in such an expression is evaluated only if the first one is n
 * x and y returns x if x is falsy; otherwise, it evaluates and returns y.
 * x or y returns x if x is truthy; otherwise, it evaluates and returns y.
 
-`For instance:`
+For instance:
 ```
 # division is never evaluated, because the first argument is True
 lazy_or = True or (1 / 0)  # True
@@ -176,3 +176,22 @@ lazy_or = True or (1 / 0)  # True
 # division is never evaluated, because the first argument is False
 lazy_and = False and (1 / 0)  # False
 ```
+## Escape sequences
+Escaping is using backslashes(\) to be able to use quotes(',") inside a string
+
+* Backslashes to escape quotes
+```
+print('deleted\b sign')  # delete sign
+```
+* \t – horizontal tabulation
+* \v – vertical tabulation
+* \n – newline.
+```
+print('Hello \nWorld!')
+Hello
+World!
+```
+len() of string with escaping character included in it includes in its counting.
+
+
+
