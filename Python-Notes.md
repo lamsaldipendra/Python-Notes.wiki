@@ -6,6 +6,8 @@ Function
     In some sense, a function is a subprogram that can be reused within your programs. 
     When the name of a function is followed by parentheses, it means that it was called to get the result.
 
+***
+
 Using quotes convention
 
     Use double quotes if your string contains single quotes, for example, "You're doing great!"
@@ -18,6 +20,8 @@ Escaping
     Using the backslash symbol (\) before the quotes inside of the string will tell Python that the quote symbol that follows it is a part of the string.
     Rather than its end or beginning. It is called escaping.
 
+***
+
 Multiple lines 
 
     You can also write multi-line strings in Python, and to do that you need to use triple quotes on each side of the string literal.
@@ -29,6 +33,8 @@ Multiple lines
     multi-line
     string""")
 
+***
+
 Type Casting
 
     The process of converting a value to another type is also called type casting
@@ -39,6 +45,8 @@ Type Casting
     age = int(raw_age)
     print(type(age))  # <class 'int'>
     string containing float numbers cannot be converted to int directly. Change to float then to int. But str with int number can be converted to float directly
+
+***
 
 Arithmetic Operation
 
@@ -93,6 +101,8 @@ Knuth's style
               - ira_deduction
               - student_loan_interest)
 
+***
+
 Boolean logic
 
     True False value
@@ -132,7 +142,7 @@ Truthy and Falsy Values
     Example: Falsy;
     print(0.0 or False)  # False
     print(False and "")  # False
-    
+
     Truthy;
     # `and` has a higher priority than `or`
     truthy_integer = False or 5 and 100  # 100
@@ -141,6 +151,6 @@ Truthy and Falsy Values
     Example: tricky = not (False or '')  # True
 
 Short-circuit evaluation
-> The second operand in such an expression is evaluated only if the first one is not sufficient to evaluate the whole expression.
-> x and y returns x if x is falsy; otherwise, it evaluates and returns y.
-> x or y returns x if x is truthy; otherwise, it evaluates and returns y.
+> > The second operand in such an expression is evaluated only if the first one is not sufficient to evaluate the whole expression.
+> > x and y returns x if x is falsy; otherwise, it evaluates and returns y.
+> > x or y returns x if x is truthy; otherwise, it evaluates and returns y.
