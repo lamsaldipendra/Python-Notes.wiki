@@ -21,14 +21,14 @@ Rather than its end or beginning. It is called escaping.
 ## Multiple lines 
 
 You can also write multi-line strings in Python, and to do that you need to use triple quotes on each side of the string literal.
-````
-Example: 
+`Example:`
+```
 print("""This
 is
 a
 multi-line
 string""")
-````
+```
 
 ## Type Casting
 
@@ -44,47 +44,51 @@ string containing float numbers cannot be converted to int directly. Change to f
 
 ## Arithmetic Operation
 
-    Four arithmetic operation. Double slash(//) used for integer division. Error if try to divide by zero.
-    Reminder of division to find of even or odd number
+Four arithmetic operation. Double slash(//) used for integer division. Error if try to divide by zero.
+Reminder of division to find of even or odd number
+
+`Examples:`
+```
+print(7 % 2)  # 1, because 7 is an odd number
+print(8 % 2)  # 0, because 8 is an even number
+```   
+```
+# Divide the number by itself
+print(4 % 4)     # 0
+# At least one number is a float
+print(11 % 6.0)  # 5.0
+# The first number is less than the divisor
+print(55 % 77)   # 55
+# With negative numbers, it preserves the divisor sign
+print(-11 % 5)    # 4. 5 is positive so reminder is positive.
+print(11 % -5)    # -4 5 is negative so reminder is negative.
+```
+  
+Exponention means to the power
+`Example:`
+```
+print(10 ** 2)  # 100
+```
+
+## Operation priority
+
+To sum up, there is a list of priorities for all considered operations:
+* parentheses
+* power
+* unary minus
+* multiplication, division, and remainder
+* addition and subtraction
     
-    Examples:
-    print(7 % 2)  # 1, because 7 is an odd number
-    print(8 % 2)  # 0, because 8 is an even number
-    
-    # Divide the number by itself
-    print(4 % 4)     # 0
-    # At least one number is a float
-    print(11 % 6.0)  # 5.0
-    # The first number is less than the divisor
-    print(55 % 77)   # 55
-    # With negative numbers, it preserves the divisor sign
-    print(-11 % 5)    # 4. 5 is positive so reminder is positive.
-    print(11 % -5)    # -4 5 is negative so reminder is negative.
-    
-    Exponention. to the power
-    Example: print(10 ** 2)  # 100
+In case of same priority operations, Python follows a left-to-right operation convention from mathematics
 
+## PEP on binary operation
 
-Operation priority
-
-    To sum up, there is a list of priorities for all considered operations:
-
-    parentheses
-    power
-    unary minus
-    multiplication, division, and remainder
-    addition and subtraction
-    
-    In case of same priority operations, Python follows a left-to-right operation convention from mathematics
-
-PEP on binary operation
-
-    surround a binary operator with a single space on both sides
-    Example:
-    number=30+12      # No!
-    number = 30 + 12  # It's better this way
-    
-
+surround a binary operator with a single space on both sides
+`Example:`
+```
+number=30+12      # No!
+number = 30 + 12  # It's better this way
+```  
 ### Knuth's style
 
     formulas always break before binary operations
