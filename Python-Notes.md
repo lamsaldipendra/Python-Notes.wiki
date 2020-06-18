@@ -6,17 +6,65 @@ A function is a block of code that does some useful work for you, e.g. prints a 
 In some sense, a function is a subprogram that can be reused within your programs. 
 When the name of a function is followed by parentheses, it means that it was called to get the result.
 
-## Using quotes convention
+## PEP8
+
+### Using quotes convention
 
 Use double quotes if your string contains single quotes, for example, "You're doing great!"
 Use single quotes if your string contains double quotes, for example, 'Have you read "Hamlet"?'
 do NOT mix two styles in one literal, for example, something like "string!' is NOT correct
+
+### Avoid extra spaces
+Sometimes you may add some spaces even if you don't really need it. This will reduce the readability of your code.
+
+Avoid extra spaces within parentheses.
+```
+Good:print('Hello!')
+Bad:print( 'Hello!' )
+```
+Avoid an extra space before an open parenthesis.
+```
+Good:print('some text')
+Bad:print ('some text')
+```
 most importantly, be consistent in your use!
 
-## Escaping
+### Code style convention
 
-Using the backslash symbol (\) before the quotes inside of the string will tell Python that the quote symbol that follows it is a part of the string.
-Rather than its end or beginning. It is called escaping.
+To define `variable` use `lowercase and underscores` to split words. Even if it's an abbreviation.
+```
+http_response  # yes!
+httpresponse   # no
+myVariable     # no, that's from Java
+```
+To define a `constant`, it's common to write its name in `ALL CAPITAL LETTERS` and, again, separate words with `underscores`.
+```
+SPEED_OF_LIGHT = 299792458
+```
+Choose a name that makes sense. The variable name must be readable and descriptive and should explain to the reader what sort of values will be stored in it.
+```
+score  # yes!
+s      # no
+ 
+count  # yes!
+n      # no
+```
+Don't use too generic names. Try to choose a name that will explain the meaning of the variable. But don't make it too wordy. 1-3 words are usually enough.
+```
+http_response                  # yes!
+var1                           # no
+http_response_from_the_server  # no, some words can be dropped
+```
+If a word is long, try to find the most common and expected short form to make it be guessed easily later.
+```
+output_file_path  # yes!
+fpath             # no
+output_flpth      # no
+```
+Avoid names from the built-in types list.
+```
+str = 'Hello!'  # no, because in the further code you can't use str type as it'
+```
 
 ## Multiple lines 
 
