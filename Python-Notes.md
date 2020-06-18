@@ -1,54 +1,48 @@
 # Python Notes
 
-Function
+## Function
 
-    A function is a block of code that does some useful work for you, e.g. prints a text. 
-    In some sense, a function is a subprogram that can be reused within your programs. 
-    When the name of a function is followed by parentheses, it means that it was called to get the result.
+A function is a block of code that does some useful work for you, e.g. prints a text. 
+In some sense, a function is a subprogram that can be reused within your programs. 
+When the name of a function is followed by parentheses, it means that it was called to get the result.
 
-***
+## Using quotes convention
 
-Using quotes convention
+Use double quotes if your string contains single quotes, for example, "You're doing great!"
+Use single quotes if your string contains double quotes, for example, 'Have you read "Hamlet"?'
+do NOT mix two styles in one literal, for example, something like "string!' is NOT correct
+most importantly, be consistent in your use!
 
-    Use double quotes if your string contains single quotes, for example, "You're doing great!"
-    Use single quotes if your string contains double quotes, for example, 'Have you read "Hamlet"?'
-    do NOT mix two styles in one literal, for example, something like "string!' is NOT correct
-    most importantly, be consistent in your use!
+## Escaping
 
-Escaping
+Using the backslash symbol (\) before the quotes inside of the string will tell Python that the quote symbol that follows it is a part of the string.
+Rather than its end or beginning. It is called escaping.
 
-    Using the backslash symbol (\) before the quotes inside of the string will tell Python that the quote symbol that follows it is a part of the string.
-    Rather than its end or beginning. It is called escaping.
+## Multiple lines 
 
-***
+You can also write multi-line strings in Python, and to do that you need to use triple quotes on each side of the string literal.
+````
+Example: 
+print("""This
+is
+a
+multi-line
+string""")
+````
 
-Multiple lines 
+## Type Casting
 
-    You can also write multi-line strings in Python, and to do that you need to use triple quotes on each side of the string literal.
-    
-    Example: 
-    print("""This
-    is
-    a
-    multi-line
-    string""")
+The process of converting a value to another type is also called type casting
+Example.
+```` 
+raw_age = "22"
+print(type(raw_age))  # <class 'str'>
+age = int(raw_age)
+print(type(age))  # <class 'int'>
+````
+string containing float numbers cannot be converted to int directly. Change to float then to int. But str with int number can be converted to float directly
 
-***
-
-Type Casting
-
-    The process of converting a value to another type is also called type casting
-    
-    Example:
-    raw_age = "22"
-    print(type(raw_age))  # <class 'str'>
-    age = int(raw_age)
-    print(type(age))  # <class 'int'>
-    string containing float numbers cannot be converted to int directly. Change to float then to int. But str with int number can be converted to float directly
-
-***
-
-Arithmetic Operation
+## Arithmetic Operation
 
     Four arithmetic operation. Double slash(//) used for integer division. Error if try to divide by zero.
     Reminder of division to find of even or odd number
@@ -91,7 +85,7 @@ PEP on binary operation
     number = 30 + 12  # It's better this way
     
 
-Knuth's style
+### Knuth's style
 
     formulas always break before binary operations
     # Yes: easy to match operators with operands
@@ -101,9 +95,7 @@ Knuth's style
               - ira_deduction
               - student_loan_interest)
 
-***
-
-Boolean logic
+## Boolean logic
 
     True False value
     3 boolean operators
@@ -128,29 +120,30 @@ Boolean logic
     Here are the operators in order of their priorities: not, and, or. So, not is considered first, than and, finally or.
     print(False or not False)  # True
 
-Truthy and Falsy Values
+# Truthy and Falsy Values
 
-    When used with logical operators, values of non-boolean types, such as integers or strings, are called truthy or falsy
-    It depends on whether they are interpreted as True or False.
+     When used with logical operators, values of non-boolean types, such as integers or strings, are called truthy or falsy
+     It depends on whether they are interpreted as True or False.
 
-    The following values are evaluated to False in Python:
-    constants defined to be false: None and False,
-    zero of any numeric type: 0, 0.0,
-    empty sequences and containers: "", [], {}.
-    Anything else generally evaluates to True
-    
-    Example: Falsy;
-    print(0.0 or False)  # False
-    print(False and "")  # False
+     The following values are evaluated to False in Python:
+     constants defined to be false: None and False,
+     zero of any numeric type: 0, 0.0,
+     empty sequences and containers: "", [], {}.
+     Anything else generally evaluates to True
+     
+     Example: Falsy;
+     print(0.0 or False)  # False
+     print(False and "")  # False
 
-    Truthy;
-    # `and` has a higher priority than `or`
-    truthy_integer = False or 5 and 100  # 100
+     Truthy;
+     # `and` has a higher priority than `or`
+     truthy_integer = False or 5 and 100  # 100
 
-    The operators or and and return one of their operands, not necessarily of the boolean type. But, not always returns a boolean value.
-    Example: tricky = not (False or '')  # True
+     The operators or and and return one of their operands, not necessarily of the boolean type. But, not always returns a boolean value.
+     Example: tricky = not (False or '')  # True
 
-Short-circuit evaluation
-> > The second operand in such an expression is evaluated only if the first one is not sufficient to evaluate the whole expression.
-> > x and y returns x if x is falsy; otherwise, it evaluates and returns y.
-> > x or y returns x if x is truthy; otherwise, it evaluates and returns y.
+## Short-circuit evaluation
+
+The second operand in such an expression is evaluated only if the first one is not sufficient to evaluate the whole expression.
+x and y returns x if x is falsy; otherwise, it evaluates and returns y.
+x or y returns x if x is truthy; otherwise, it evaluates and returns y.
