@@ -141,6 +141,6 @@ Truthy and Falsy Values
     Example: tricky = not (False or '')  # True
 
 Short-circuit evaluation
-The second operand in such an expression is evaluated only if the first one is not sufficient to evaluate the whole expression.
-x and y returns x if x is falsy; otherwise, it evaluates and returns y.
-x or y returns x if x is truthy; otherwise, it evaluates and returns y.
+> The second operand in such an expression is evaluated only if the first one is not sufficient to evaluate the whole expression.
+> x and y returns x if x is falsy; otherwise, it evaluates and returns y.
+> x or y returns x if x is truthy; otherwise, it evaluates and returns y.
