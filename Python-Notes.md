@@ -115,42 +115,55 @@ And operator:
 * d = False and True   # False
 ```
 OR operator:
-    a = True or True    # True
-    b = True or False   # True
-    c = False or False  # False
-    d = False or True   # True
+```
+* a = True or True    # True
+* b = True or False   # True
+* c = False or False  # False
+* d = False or True   # True
+```
 
-    NOT operator:
-    to_be = True           # to_be is True
-    not_to_be = not to_be  # not_to_be is False
-    
-    Here are the operators in order of their priorities: not, and, or. So, not is considered first, than and, finally or.
-    print(False or not False)  # True
+NOT operator:
+```
+* to_be = True           # to_be is True
+* not_to_be = not to_be  # not_to_be is False
+```
+   
+Here are the operators in order of their priorities: not, and, or. So, not is considered first, than and, finally or.
+```
+print(False or not False)  # True
+```
 
 # Truthy and Falsy Values
 
-     When used with logical operators, values of non-boolean types, such as integers or strings, are called truthy or falsy
-     It depends on whether they are interpreted as True or False.
+When used with logical operators, values of non-boolean types, such as integers or strings, are called truthy or falsy
+It depends on whether they are interpreted as True or False.
 
-     The following values are evaluated to False in Python:
-     constants defined to be false: None and False,
-     zero of any numeric type: 0, 0.0,
-     empty sequences and containers: "", [], {}.
-     Anything else generally evaluates to True
+`The following values are evaluated to False in Python:`
+* constants defined to be false: None and False,
+* zero of any numeric type: 0, 0.0,
+* empty sequences and containers: "", [], {}.
+* Anything else generally evaluates to True
      
-     Example: Falsy;
-     print(0.0 or False)  # False
-     print(False and "")  # False
+`Example: Falsy;`
+``` 
+print(0.0 or False)  # False
+print(False and "")  # False
+```
 
-     Truthy;
-     # `and` has a higher priority than `or`
-     truthy_integer = False or 5 and 100  # 100
+`Truthy;`
+```
+* # `and` has a higher priority than `or`
+* truthy_integer = False or 5 and 100  # 100
+```
 
-     The operators or and and return one of their operands, not necessarily of the boolean type. But, not always returns a boolean value.
-     Example: tricky = not (False or '')  # True
+The operators or and and return one of their operands, not necessarily of the boolean type. But, not always returns a boolean value.
+`Example: `
+```
+tricky = not (False or '')  # True
+```
 
 ## Short-circuit evaluation
 
 The second operand in such an expression is evaluated only if the first one is not sufficient to evaluate the whole expression.
-x and y returns x if x is falsy; otherwise, it evaluates and returns y.
-x or y returns x if x is truthy; otherwise, it evaluates and returns y.
+* x and y returns x if x is falsy; otherwise, it evaluates and returns y.
+* x or y returns x if x is truthy; otherwise, it evaluates and returns y.
