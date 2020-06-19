@@ -342,6 +342,18 @@ print(f'Rounding {needed_percent_number} to 1 decimal place is {needed_percent_n
 
 ## Changing Strings
 
+First string is assigned to a variable then a changing method is called having string inside a parenthesis
+a list of common string methods of that kind:
+* `str.replace(old, new[, count])` replaces all occurrences of the `old` string with the `new` one. The `count` parameter is optional, and if specified, only the first `count` occurrences are replaced in the given string.
+* `str.upper()` converts all characters of the string to the upper case.
+* `str.lower()` converts all characters of the string to the lower case.
+* `str.title()` converts the first character of each word to upper case.
+* `str.swapcase()` converts upper case to lower case and vice versa.
+* `str.capitalize()` changes the first character of the string to the title case and the rest to the lower case.
+
+
+
+
 
 
 
