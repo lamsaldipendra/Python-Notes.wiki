@@ -351,13 +351,31 @@ a list of common string methods of that kind:
 * `str.swapcase()` converts upper case to lower case and vice versa.
 * `str.capitalize()` changes the first character of the string to the title case and the rest to the lower case.
 
+## "Editing" a string
 
+* `str.lstrip([chars])` removes the leading characters (i.e. characters from the left side). If the argument chars isn’t specified, leading whitespaces are removed.
+* `str.rstrip([chars])` removes the trailing characters (i.e. characters from the right side). The default for the argument chars is also whitespace.
+* `str.strip([chars])` removes both the leading and the trailing characters. The default is whitespace.
 
-
-
-
-
-
-
+## Identity testing
+### Many copies of equal values
+```
+a = [1, 2, 3]
+b = [1, 2, 3]
+c = a
+print(a)  # [1, 2, 3]
+print(b)  # [1, 2, 3]
+print(c)  # [1, 2, 3]
+```
+After Modification
+```
+a = [1, 2, 3]
+b = [1, 2, 3]
+c = a
+a[0] = 5
+print(a)  # [5, 2, 3] - changed
+print(b)  # [1, 2, 3] - didn't change
+print(c)  # [5, 2, 3] - also changed
+```
 
 
