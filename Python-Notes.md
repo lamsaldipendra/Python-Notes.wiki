@@ -378,4 +378,31 @@ print(b)  # [1, 2, 3] - didn't change
 print(c)  # [5, 2, 3] - also changed
 ```
 
+## Search in a string
+Membership testing
+```
+print("apple" in "pineapple")  # True
+print('' not in "lemon")  # False
+```
+Boolean search in a string
+```
+email = "email_address@something.com"
+print(email.startswith("www."))          # False
+print(email.endswith("@something.com"))  # True
+```
+Start and end in given position
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
