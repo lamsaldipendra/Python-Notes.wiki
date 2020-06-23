@@ -392,12 +392,28 @@ print(email.endswith("@something.com"))  # True
 ```
 Start and end in given position
 
+## Datetime module
+The `datetime` module has several classes that make working with time easy:
 
+`datetime.date` represents standard date;
+`datetime.time` represents standard time, independent from the date;
+`datetime.timedelta` represents the difference between two points in time;
+`datetime.tzinfo` represents timezones;
+`datetime.datetime` represents both time and date together.
 
-
-
-
-
+### datetime.datetime
+```
+import datetime
+vostok_1 = datetime.datetime(1961, 4, 12, 6, 7)
+print(vostok_1)  # 1961-04-12 06:07:00
+print(vostok_1.time())  # 06:07:00
+print(vostok_1.date())  # 1961-04-12
+```
+current time and date
+```
+print(datetime.datetime.now())  # 2019-09-12 17:18:23.620734
+print(datetime.datetime.today())  # 2019-09-12 17:18:23.625716
+```
 
 
 
