@@ -415,6 +415,19 @@ print(datetime.datetime.now())  # 2019-09-12 17:18:23.620734
 print(datetime.datetime.today())  # 2019-09-12 17:18:23.625716
 ```
 
+## Datetime parsing and formatting
+Dealing with different date formats
+
+
+
+
+
+
+
+
+
+
+
 
 
 
