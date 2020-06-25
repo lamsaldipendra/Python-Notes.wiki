@@ -419,6 +419,79 @@ print(datetime.datetime.today())  # 2019-09-12 17:18:23.625716
 Dealing with different date formats
 
 
+## List
+```
+List_ = ['apple', 'orange', 'mango']
+Listofwords = list('Dipendra')
+len(list)
+empty_list = []
+empty_list2 = ()
+```
+
+## Indexes
+List
+```
+colors = ['red', 'green', 'blue']
+first_elem = colors[0]   # 'red'
+```
+String
+```
+pet = "cat"
+first_char = pet[0]   # 'c'
+```
+When using indexes, it's important to stay within the range of your sequence: you'll get an error `(called IndexError)`
+
+```
+colors = ['red', 'green', 'blue']
+pet = "cat"
+print(colors[3])  # IndexError: list index out of range
+print(pet[3])     # IndexError: string index out of range
+```
+Changing Element of list and string
+List element can be changed but not string
+```
+colors = ['red', 'green', 'blue']
+colors[1] = 'white'
+print(colors)  # ['red', 'white', 'blue']
+
+pet = "cat"
+pet[0] = "b"
+# TypeError: 'str' object does not support item assignment
+```
+Negative indexes
+```
+colors = ['red', 'green', 'blue']
+last_elem = colors[-1]    # 'blue
+pet = "cat"
+second_char = pet[-2]  # 'a'
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
