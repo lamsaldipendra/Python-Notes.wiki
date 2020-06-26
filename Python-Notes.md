@@ -465,6 +465,49 @@ last_elem = colors[-1]    # 'blue
 pet = "cat"
 second_char = pet[-2]  # 'a'
 ```
+## Slicing
+getting elements from a particular section by their indexes. This is called slicing
+```
+fib_nums = [0, 1, 1, 2, 3, 5, 8, 13, 21]
+print(fib_nums[2:5])  # [1, 2, 3]
+```
+The full syntax for slicing looks like this:
+```
+sequence[start:stop:step]  # from start to end-1, by step
+```
+This statement produces a slice of the sequence where `start` is an index of the first needed element (the element is included in the slice) and `stop` is an index of the last element (the element is not included in the slice), `step` is an interval between elements to be chosen.
+
+In the case the start stop and step not specified returns values without any constraints.
+
+Can also use on string inside a list value
+```
+snakes = ['python', 'cobra', 'viper']
+print(snakes[:2])     # ['python', 'cobra']
+print(snakes[0][:2])  # py
+```
+Negative Index
+```
+pets = ['dog', 'cat', 'parrot', 'gecko']
+print(pets[-2:])   # ['parrot', 'gecko']
+print(pets[:-2])   # ['dog', 'cat']
+print(pets[::-1])  # ['gecko', 'parrot', 'cat', 'dog']
+print(pets[::-2])  # ['gecko', 'cat']
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
