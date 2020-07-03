@@ -493,10 +493,19 @@ print(pets[:-2])   # ['dog', 'cat']
 print(pets[::-1])  # ['gecko', 'parrot', 'cat', 'dog']
 print(pets[::-2])  # ['gecko', 'cat']
 ```
-
-
-
-
+## For loop
+If the for range defined it takes the value as last
+for loop for list 
+```
+a = int(input())
+l = []
+for _i in range(a):
+    b = int(input())
+    l.append(b)
+for k in l:
+    if k % 7 == 0:
+        print(k ** 2)
+```
 
 
 
